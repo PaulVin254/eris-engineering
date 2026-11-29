@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   Copy,
@@ -10,6 +11,7 @@ import {
   CornerDownLeft,
   Loader2,
   Mail,
+  ArrowUpRight,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -55,15 +57,15 @@ const LeadCaptureForm = ({
   };
 
   return (
-    <Card className="mt-4 border border-orange-200 bg-orange-50/50 shadow-sm backdrop-blur-sm">
+    <Card className="mt-4 border border-[#E2E5E2] bg-[#F1F2F0] shadow-sm">
       <CardHeader className="pb-3">
-        <CardTitle className="text-lg text-slate-800 flex items-center gap-2">
-          <Mail className="h-5 w-5 text-orange-500" />
-          Where should I send your PDF?
+        <CardTitle className="text-lg text-[#121413] flex items-center gap-2">
+          <Mail className="h-5 w-5 text-[#1B3B2B]" />
+          Where should we send your PDF estimate?
         </CardTitle>
-        <CardDescription>
-          Enter your details to receive your official construction estimate and
-          project breakdown immediately.
+        <CardDescription className="text-[#525855]">
+          Enter your name and email to receive your itemized cost estimate and
+          build breakdown immediately.
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -74,7 +76,7 @@ const LeadCaptureForm = ({
               value={name}
               onChange={(e) => setName(e.target.value)}
               required
-              className="bg-white"
+              className="bg-white border-[#E2E5E2]"
             />
           </div>
           <div className="space-y-1">
@@ -84,14 +86,14 @@ const LeadCaptureForm = ({
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              className="bg-white"
+              className="bg-white border-[#E2E5E2]"
             />
           </div>
           <Button
             type="submit"
-            className="w-full bg-orange-500 hover:bg-orange-600"
+            className="w-full bg-[#1B3B2B] hover:bg-[#142C20] text-[#FAFAFA]"
           >
-            Send My Free PDF
+            Send My Free PDF Estimate
           </Button>
         </form>
       </CardContent>
@@ -132,7 +134,7 @@ const FormattedMessage = ({ content }: { content: string }) => {
         if (trimmed.startsWith("* ") || trimmed.startsWith("- ")) {
           return (
             <div key={i} className="flex gap-2 ml-1">
-              <span className="text-orange-500 font-bold mt-0.5">•</span>
+              <span className="text-[#1B3B2B] font-bold mt-0.5">•</span>
               <span>{parseBold(trimmed.substring(2))}</span>
             </div>
           );
@@ -318,39 +320,74 @@ export function CalculatorClient() {
     }
   };
 
+  const starterPrompts = [
+    "2-bedroom bungalow in Vihiga on a KES 3M budget",
+    "3-bedroom modern bungalow in Nakuru",
+    "4-bedroom maisonette in Kiambu",
+  ];
+
   return (
-    <main className="flex-1 pt-24 pb-8 px-4 container mx-auto max-w-4xl flex flex-col h-[calc(100vh-4rem)]">
+    <main className="flex-1 pt-28 pb-8 px-4 sm:px-6 container mx-auto max-w-4xl flex flex-col min-h-[calc(100vh-1rem)]">
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
         className="text-center mb-6 space-y-2 flex-shrink-0"
       >
-        <h1 className="text-3xl md:text-4xl font-bold text-slate-900">
-          Fundi: Construction Partner
+        <p className="text-xs font-mono uppercase tracking-widest text-[#1B3B2B]">
+          Eris Cost Estimator
+        </p>
+        <h1 className="text-3xl md:text-4xl font-normal tracking-[-0.025em] text-[#121413]">
+          Estimate what your build will actually cost.
         </h1>
-        <p className="text-muted-foreground">
-          Real-time, AI-powered cost breakdown.
+        <p className="text-sm sm:text-base text-[#525855] font-light max-w-xl mx-auto">
+          Describe your house size, county, and finish level to get a realistic
+          Kenyan materials and labor breakdown in seconds.
         </p>
       </motion.div>
 
-      <Card className="flex-1 flex flex-col border-2 border-slate-200 shadow-xl overflow-hidden bg-background">
-        <CardHeader className="bg-slate-900 text-white p-4 flex-shrink-0">
-          <CardTitle className="flex items-center gap-2 text-xl">
-            <span className="animate-pulse text-orange-500">●</span>
-            Consultation Room
+      <Card className="flex-1 flex flex-col border border-[#E2E5E2] shadow-sm overflow-hidden bg-white rounded-xl">
+        <CardHeader className="bg-[#121413] text-[#FAFAFA] p-4 flex-shrink-0">
+          <CardTitle className="flex items-center justify-between gap-2 text-base font-medium">
+            <span className="flex items-center gap-2">
+              <span className="h-2 w-2 rounded-full bg-emerald-400" />
+              Eris Engineering Cost Assistant
+            </span>
+            <Link
+              href="/contact"
+              className="inline-flex items-center gap-1 text-xs font-normal text-white/80 hover:text-white transition-colors"
+            >
+              <span>Want an engineer-verified BOQ? Book Free Review</span>
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </Link>
           </CardTitle>
         </CardHeader>
 
         <CardContent className="flex-1 p-0 overflow-hidden flex flex-col">
-          <ChatMessageList className="flex-1 p-4">
+          <ChatMessageList className="flex-1 p-4 sm:p-6">
             {messages.length === 0 && (
-              <div className="flex flex-col items-center justify-center h-full text-center text-muted-foreground p-8 opacity-50">
-                <span className="text-6xl mb-4">👷🏾‍♂️</span>
-                <p>
-                  Tell me about your project. I can help with estimates,
-                  materials, and labor costs.
-                </p>
+              <div className="flex flex-col items-center justify-center h-full text-center p-6 space-y-5">
+                <div className="space-y-1.5 max-w-md">
+                  <p className="text-base font-medium text-[#121413]">
+                    Tell us what you are planning to build.
+                  </p>
+                  <p className="text-sm text-[#525855] font-light">
+                    Try one of these examples or type your own plot location,
+                    bedrooms, and budget below:
+                  </p>
+                </div>
+                <div className="flex flex-wrap justify-center gap-2">
+                  {starterPrompts.map((sample) => (
+                    <button
+                      key={sample}
+                      type="button"
+                      onClick={() => handleSubmit(undefined, sample)}
+                      className="rounded-lg border border-[#E2E5E2] bg-[#F1F2F0] hover:border-[#1B3B2B] px-3.5 py-2 text-xs text-[#121413] transition-colors"
+                    >
+                      {sample}
+                    </button>
+                  ))}
+                </div>
               </div>
             )}
             {messages.map((msg, idx) => (
@@ -383,21 +420,21 @@ export function CalculatorClient() {
                         />
                       )}
                       {msg.showEstimateButton && (
-                        <div className="flex items-center gap-2 mt-4 p-3 bg-orange-50/50 border border-orange-100 rounded-md text-orange-800 text-sm font-medium">
+                        <div className="flex items-center gap-2 mt-4 p-3 bg-[#F1F2F0] border border-[#E2E5E2] rounded-md text-[#121413] text-sm font-medium">
                           {msg.emailStatus === "sending" ? (
                             <>
-                              <Loader2 className="h-4 w-4 animate-spin text-orange-500" />
-                              ⏳ Sending official report...
+                              <Loader2 className="h-4 w-4 animate-spin text-[#1B3B2B]" />
+                              Sending your cost report...
                             </>
                           ) : msg.emailStatus === "sent" ? (
                             <>
-                              <Check className="h-4 w-4 text-green-500" />✅
-                              Official report sent!
+                              <Check className="h-4 w-4 text-[#1B3B2B]" />
+                              Cost report sent!
                             </>
                           ) : (
                             <>
-                              <Loader2 className="h-4 w-4 animate-spin text-orange-500" />
-                              ⏳ Preparing your report...
+                              <Loader2 className="h-4 w-4 animate-spin text-[#1B3B2B]" />
+                              Preparing your cost report...
                             </>
                           )}
                         </div>
@@ -455,10 +492,10 @@ export function CalculatorClient() {
                 <Button
                   type="submit"
                   size="sm"
-                  className="ml-auto gap-1.5"
+                  className="ml-auto gap-1.5 bg-[#1B3B2B] hover:bg-[#142C20] text-[#FAFAFA]"
                   disabled={loading || !prompt.trim()}
                 >
-                  Send Message
+                  Get Estimate
                   <CornerDownLeft className="size-3.5" />
                 </Button>
               </div>

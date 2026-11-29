@@ -30,11 +30,12 @@ const SignatureSeriesSection = () => {
         {/* Stacked Editorial Header */}
         <motion.div {...reveal} className="max-w-2xl mb-14 md:mb-16">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal tracking-[-0.025em] leading-[1.1] text-[#121413]">
-            Signature architectural series.
+            Ready-to-build house designs.
           </h2>
           <p className="mt-4 text-base md:text-lg text-[#525855] font-light leading-relaxed">
-            Pre-engineered residential designs with complete structural drawings,
-            ready for site adaptation and immediate mobilization.
+            Choose from 5 proven architectural designs tailored for Kenyan
+            plots—each backed by full structural drawings and an upfront build
+            cost estimate before you start.
           </p>
         </motion.div>
 
@@ -92,7 +93,7 @@ const SignatureSeriesSection = () => {
                 href={`/projects/${activeResidence.slug}`}
                 className="inline-flex items-center gap-2 rounded-lg bg-[#1B3B2B] text-[#FAFAFA] hover:bg-[#142C20] px-5 py-3 text-sm font-medium shrink-0 self-start transition-colors"
               >
-                <span>View Residence</span>
+                <span>See Design &amp; Build Cost</span>
                 <ArrowUpRight size={15} weight="regular" />
               </Link>
             </div>

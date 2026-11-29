@@ -42,7 +42,7 @@ export default function NotFound() {
               href="/projects"
               className="inline-flex items-center gap-2 rounded-lg border border-[#E2E5E2] bg-white hover:border-[#121413] text-[#121413] px-6 py-3 text-sm font-medium transition-colors"
             >
-              <span>Selected Residences</span>
+              <span>Browse Projects</span>
             </Link>
           </div>
         </div>

@@ -185,7 +185,7 @@ export function ContactInquiryForm() {
             render={({ field }) => (
               <FormItem>
                 <FormLabel className="text-sm font-medium text-[#121413]">
-                  Commission Type
+                  What do you need help with?
                 </FormLabel>
                 <Select
                   onValueChange={field.onChange}
@@ -193,21 +193,24 @@ export function ContactInquiryForm() {
                 >
                   <FormControl>
                     <SelectTrigger className="h-12 rounded-lg border-[#E2E5E2] bg-[#FAFAFA] text-[#121413] focus:ring-[#1B3B2B]">
-                      <SelectValue placeholder="Select scope" />
+                      <SelectValue placeholder="Choose your build stage" />
                     </SelectTrigger>
                   </FormControl>
                   <SelectContent>
-                    <SelectItem value="residential">
-                      Custom Private Residence
+                    <SelectItem value="design_and_boq">
+                      Custom House Plans &amp; Cost Breakdown (BOQ)
+                    </SelectItem>
+                    <SelectItem value="site_supervision">
+                      Independent Site Supervision (I have my own fundi)
+                    </SelectItem>
+                    <SelectItem value="turnkey_build">
+                      Full Fixed-Price Build (Design to Handover)
+                    </SelectItem>
+                    <SelectItem value="boq_audit">
+                      BOQ / Drawing Audit (Check an existing quote)
                     </SelectItem>
                     <SelectItem value="commercial">
-                      Commercial Structure
-                    </SelectItem>
-                    <SelectItem value="renovation">
-                      Structural Renovation
-                    </SelectItem>
-                    <SelectItem value="consultation">
-                      Feasibility and Engineering Advisory
+                      Commercial Structure or Renovation
                     </SelectItem>
                   </SelectContent>
                 </Select>
@@ -234,12 +237,15 @@ export function ContactInquiryForm() {
                     </SelectTrigger>
                   </FormControl>
                   <SelectContent>
-                    <SelectItem value="under_5m">
-                      Under KES 5 Million
+                    <SelectItem value="2m_5m">
+                      KES 2M to 5M
                     </SelectItem>
                     <SelectItem value="5m_10m">KES 5M to 10M</SelectItem>
                     <SelectItem value="10m_20m">KES 10M to 20M</SelectItem>
                     <SelectItem value="20m_plus">KES 20M and above</SelectItem>
+                    <SelectItem value="unsure">
+                      Not sure yet — need cost guidance
+                    </SelectItem>
                   </SelectContent>
                 </Select>
                 <FormMessage />
@@ -273,7 +279,7 @@ export function ContactInquiryForm() {
           disabled={isSubmitting}
           className="w-full sm:w-auto h-12 px-8 rounded-lg bg-[#1B3B2B] hover:bg-[#142C20] text-[#FAFAFA] text-sm font-medium"
         >
-          {isSubmitting ? "Sending..." : "Send Inquiry"}
+          {isSubmitting ? "Booking..." : "Book My Free Project Review"}
         </Button>
       </form>
     </Form>

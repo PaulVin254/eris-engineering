@@ -8,16 +8,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { SIGNATURE_RESIDENCES } from "@/data/signatureResidences";
 
 export const metadata: Metadata = {
-  title: "Signature Architectural Series",
+  title: "Ready-to-Build House Designs & Cost Ranges",
   description:
-    "Five construction-ready private residences engineered for Kenyan soil conditions, complete with structural calculations and itemized Bills of Quantities.",
+    "Five pre-engineered house designs built for Kenyan plots and soils—complete with structural drawings and realistic build cost estimates upfront.",
   alternates: {
     canonical: "/concepts/",
   },
   openGraph: {
-    title: "Signature Architectural Series | Eris Engineering",
+    title: "Ready-to-Build House Designs | Eris Engineering",
     description:
-      "Five construction-ready private residences engineered for Kenyan soil conditions, complete with structural calculations and itemized BOQs.",
+      "Five pre-engineered house designs for Kenya with complete structural drawings and itemized cost breakdowns.",
     url: "/concepts/",
     type: "website",
     images: [
@@ -25,15 +25,15 @@ export const metadata: Metadata = {
         url: "/teak-hero.jpg",
         width: 1200,
         height: 630,
-        alt: "Eris Engineering Signature Architectural Series",
+        alt: "Eris Engineering ready-to-build house designs",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Signature Architectural Series | Eris Engineering",
+    title: "Ready-to-Build House Designs | Eris Engineering",
     description:
-      "Five construction-ready private residences engineered for Kenyan soil conditions.",
+      "Five pre-engineered house designs built for Kenyan plots and soils.",
     images: ["/teak-hero.jpg"],
   },
 };
@@ -59,13 +59,29 @@ export default function ConceptsPage() {
           <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <div className="max-w-3xl">
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-normal tracking-[-0.03em] leading-[1.06] text-[#121413]">
-                Signature architectural series.
+                Ready-to-build house designs.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-[#525855] font-light leading-relaxed max-w-2xl">
-                Five construction-ready private residences engineered for Kenyan
-                soil conditions, complete with structural calculations and
-                itemized Bills of Quantities.
+                Pick one of our 5 proven designs to adapt for your plot—each
+                comes with full structural drawings and an upfront build cost
+                estimate so you know what it takes before you start.
               </p>
+              <div className="mt-7 flex flex-wrap items-center gap-4">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#1B3B2B] text-[#FAFAFA] hover:bg-[#142C20] px-5 py-3 text-sm font-medium transition-colors"
+                >
+                  <span>Adapt a Design for Your Plot</span>
+                  <ArrowUpRight size={15} weight="regular" />
+                </Link>
+                <Link
+                  href="/projects/vihiga-residence/"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1B3B2B] hover:text-[#142C20] transition-colors"
+                >
+                  <span>Looking for a KES 2.5M–3.5M bungalow? See Vihiga</span>
+                  <ArrowUpRight size={15} weight="regular" />
+                </Link>
+              </div>
             </div>
           </div>
         </section>
@@ -122,7 +138,7 @@ export default function ConceptsPage() {
                       href={`/projects/${residence.slug}`}
                       className="inline-flex items-center gap-2 text-sm font-medium text-[#1B3B2B] hover:text-[#142C20] transition-colors"
                     >
-                      <span>View Residence</span>
+                      <span>See Floor Plan &amp; Cost</span>
                       <ArrowUpRight size={15} weight="regular" />
                     </Link>
                   </div>

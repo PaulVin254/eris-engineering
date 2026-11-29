@@ -41,7 +41,7 @@ export const SIGNATURE_RESIDENCES: SignatureResidence[] = [
     heroImage: "/cedar-hero.jpg",
     courtyardImage: "/cedar-living.jpg",
     architecturalThesis:
-      "Continuous timber soffits and long-span structural steel glazing that dissolve the boundary between interior living and landscape.",
+      "Wide-open timber ceilings and tall glass doors that open your living room straight onto shaded outdoor terraces.",
     narrativeTitle: "Continuous Volume and Landscape Alignment",
     narrativeParagraphs: [
       "The Cedar Horizon extends its timber ceiling plane uninterrupted from the main living hall onto deep covered terraces, framing mature foliage and natural light across generous residential plots.",
@@ -100,7 +100,7 @@ export const SIGNATURE_RESIDENCES: SignatureResidence[] = [
     heroImage: "/teak-hero.jpg",
     courtyardImage: "/teak-courtyard.jpg",
     architecturalThesis:
-      "Textural dialogue between hand-dressed stone masonry and a cantilevered upper timber sleeping volume.",
+      "Hand-dressed stone walls downstairs with a shaded, cantilevered upper bedroom wing overlooking your garden.",
     narrativeTitle: "Grounded Masonry Below, Elevated Sanctuary Above",
     narrativeParagraphs: [
       "The Teak Geometric separates entertaining and private quarters by anchoring the ground pavilion in heavy local stone while projecting the upper bedroom suite outward over the garden.",
@@ -159,7 +159,7 @@ export const SIGNATURE_RESIDENCES: SignatureResidence[] = [
     heroImage: "/quartz-exterior.jpg",
     courtyardImage: "/quartz-kitchen-patio.jpg",
     architecturalThesis:
-      "An inward-facing urban sanctuary organized around private light wells, linear brickwork, and zero-step thresholds.",
+      "A private inward-facing home built around a quiet central courtyard, bright light wells, and step-free patios.",
     narrativeTitle: "Complete Privacy Without Compromising Daylight",
     narrativeParagraphs: [
       "Designed for denser urban plots, The Quartz Linear turns its living spaces inward toward a landscaped central courtyard and sheltered dining loggia.",
@@ -218,7 +218,7 @@ export const SIGNATURE_RESIDENCES: SignatureResidence[] = [
     heroImage: "/bronze-hero.jpg",
     courtyardImage: "/bronze-living.jpg",
     architecturalThesis:
-      "Three stacked architectural volumes maximizing floor area, rooftop leisure, and natural cross-ventilation on compact urban parcels.",
+      "A three-level home built to maximize living space, natural airflow, and a private rooftop lounge on compact urban plots.",
     narrativeTitle: "Vertical Efficiency on High-Value Land",
     narrativeParagraphs: [
       "Where land footprints are tight, The Bronze Vertical stacks four functional levels of living, wellness, and entertaining with a private landscaped roof terrace.",
@@ -277,7 +277,7 @@ export const SIGNATURE_RESIDENCES: SignatureResidence[] = [
     heroImage: "/onyx-exterior.jpg",
     courtyardImage: "/onyx-living.jpg",
     architecturalThesis:
-      "A disciplined double-volume residence pairing dark mineral stonework with expansive vertical glazing.",
+      "A double-height living hall pairing dark natural stonework with tall windows built for standard quarter- and eighth-acre plots.",
     narrativeTitle: "Sculptural Volume for Narrow Residential Plots",
     narrativeParagraphs: [
       "The Onyx Villa organizes daily life around a two-story sunlit atrium and floating timber-and-steel stair, bringing architectural drama to standard quarter-acre and eighth-acre parcels.",

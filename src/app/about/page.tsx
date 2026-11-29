@@ -5,16 +5,16 @@ import PrivateInquirySection from "@/components/PrivateInquirySection";
 import { JsonLd } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
-  title: "The Practice — Structural Engineers & Leadership",
+  title: "Our Engineers & Leadership",
   description:
-    "Eris Engineering Ltd provides institutional construction governance across Kenya, led by founding civil and structural engineers under fixed-sum contracts.",
+    "Meet the licensed civil and structural engineers behind Eris Engineering Ltd—protecting Kenyan and diaspora homeowners with honest BOQs and verified builds.",
   alternates: {
     canonical: "/about/",
   },
   openGraph: {
-    title: "The Practice | Eris Engineering",
+    title: "Our Engineers | Eris Engineering",
     description:
-      "Structural engineers building enduring private architecture across Kenya under fixed-sum certainty and weekly site documentation.",
+      "Licensed structural engineers helping families build across Kenya with clear upfront costs and weekly site video proof.",
     url: "/about/",
     type: "website",
     images: [
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Practice | Eris Engineering",
+    title: "Our Engineers | Eris Engineering",
     description:
-      "Structural engineers building enduring private architecture across Kenya.",
+      "Meet the licensed structural engineers protecting family builds across Kenya.",
     images: ["/paul-wakoli.jpg"],
   },
 };
@@ -38,21 +38,21 @@ export const metadata: Metadata = {
 const TENETS = [
   {
     index: "01",
-    title: "Fixed-Sum Certainty",
+    title: "Real Costs Upfront",
     description:
-      "Every structural member, concrete grade, and finishing material is priced inside an itemized Bill of Quantities prior to site mobilization.",
+      "Every beam, bag of cement, steel bar, and finish is priced inside a clear Bill of Quantities before digging begins—no guesswork estimates.",
   },
   {
     index: "02",
-    title: "Direct Principal Supervision",
+    title: "Licensed Engineers on Your Site",
     description:
-      "Projects are managed directly by founding civil and structural engineers rather than delegated to unvetted intermediaries.",
+      "Your build is checked directly by our founding civil and structural engineers—never left to unverified middlemen.",
   },
   {
     index: "03",
-    title: "Documented Execution",
+    title: "Weekly Video & Written Proof",
     description:
-      "Weekly high-definition site inspections, material delivery records, and milestone certificates provide an unbroken engineering record.",
+      "Weekly filmed walkthroughs, delivery receipts, and written PASS/HOLD milestone reports mean you always know what is happening on site.",
   },
 ];
 
@@ -100,12 +100,12 @@ export default function AboutPage() {
           <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <div className="max-w-3xl">
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-normal tracking-[-0.03em] leading-[1.06] text-[#121413]">
-                Structural engineers building enduring private architecture.
+                Meet the structural engineers behind every site.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-[#525855] font-light leading-relaxed max-w-2xl">
-                Eris Engineering Ltd was established in Kenya to give private
-                clients and diaspora families institutional construction
-                governance from initial soil study through final handover.
+                Eris Engineering Ltd was founded in Kenya to stop families at
+                home and abroad from losing hard-earned savings to inflated
+                quotes, unsupervised fundis, and stalled sites.
               </p>
             </div>
           </div>
@@ -129,27 +129,27 @@ export default function AboutPage() {
 
               <div className="lg:col-span-7 space-y-6 max-w-2xl">
                 <h2 className="text-3xl sm:text-4xl font-normal tracking-[-0.025em] leading-[1.12] text-[#121413]">
-                  Replacing blind trust with verifiable engineering proof.
+                  Replacing blind trust with verifiable proof on site.
                 </h2>
 
                 <p className="text-base sm:text-lg text-[#525855] font-light leading-relaxed">
-                  Across Kenya, private residential construction too often fails
-                  clients living abroad. Unverified estimates, informal site
-                  supervision, and unrecorded cash disbursements turn long-term
-                  investments into stalled structures.
+                  Too many Kenyans building from abroad—or while working full
+                  time in Nairobi—end up paying twice for the same house. Vague
+                  estimates, unchecked fundis, and unverified cash requests turn
+                  family dreams into stressful, half-built structures.
                 </p>
 
                 <p className="text-base sm:text-lg text-[#525855] font-light leading-relaxed">
-                  Having witnessed close family lose capital to unmonitored
-                  building projects, our founding partners structured Eris
-                  Engineering around a single standard: remove ambiguity from
-                  every phase of construction.
+                  After watching close family lose money to unmonitored builds,
+                  our founding partners built Eris Engineering around one
+                  rule: you should never have to guess where your money went or
+                  whether the concrete was mixed properly.
                 </p>
 
                 <p className="text-base sm:text-lg text-[#121413] font-normal leading-relaxed">
-                  Every commission is governed by engineering calculations,
-                  milestone-gated capital releases, and weekly filmed
-                  inspections conducted on site by our principal engineers.
+                  Every project is backed by real engineering calculations,
+                  milestone-based payments, and weekly site videos filmed by our
+                  own engineers.
                 </p>
 
                 <div className="pt-4 border-t border-[#E2E5E2]">

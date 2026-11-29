@@ -14,7 +14,7 @@ export const VIHIGA_RESIDENCE = {
   title: "The Vihiga Residence",
   location: "Vihiga County, Western Kenya",
   brief:
-    "A 2-bedroom parents' retirement bungalow built for a Nairobi family under a KES 2.86M Bill of Quantities—designed in 4 weeks and protected at every critical pour by 5-milestone FIDIC engineering supervision.",
+    "A Nairobi family wanted a permanent 2-bedroom home for their parents on a strict KES 2.5M–3.0M budget. We delivered custom plans and a KES 2.86M BOQ in 4 weeks, then supervised their own local fundis across every critical pour.",
   specs: [
     { label: "Floor Area", value: "140 m²" },
     { label: "Official BOQ", value: "KES 2.86M" },
@@ -54,18 +54,18 @@ export const COMPLETED_RESIDENCES = [
     title: "The Kiambu Courtyard House",
     location: "Kiambu County",
     area: "460 m²",
-    status: "Completed Residence",
+    status: "Completed Turnkey Build",
     image: "/onyx-exterior.jpg",
-    note: "Five-bedroom turnkey family residence delivered against a locked Bill of Quantities with perimeter retaining walls and concealed services.",
+    note: "Five-bedroom family home built from plans to handover at one locked total price—with zero surprise material top-ups.",
   },
   {
     id: "highland-pavilion",
     title: "The Highland Pavilion",
     location: "Western Kenya",
     area: "340 m²",
-    status: "Completed Residence",
+    status: "Completed Turnkey Build",
     image: "/teak-hero.jpg",
-    note: "Three-bedroom retirement residence designed for natural cross-ventilation, solar water heating, and low-maintenance stone finishes.",
+    note: "Three-bedroom retirement home engineered for natural airflow, solar hot water, and low-maintenance stone finishes.",
   },
 ];
 
@@ -89,11 +89,11 @@ const SelectedResidences = () => {
         {/* Stacked Editorial Header */}
         <motion.div {...reveal} className="max-w-2xl mb-14 md:mb-16">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal tracking-[-0.025em] leading-[1.1] text-[#121413]">
-            Selected commissions.
+            Real builds. Real budgets.
           </h2>
           <p className="mt-4 text-base md:text-lg text-[#525855] font-light leading-relaxed">
-            Active construction and completed private homes across Kenya,
-            documented from foundation setting-out through handover.
+            From a KES 2.86M parents&apos; bungalow supervised for a family&apos;s
+            own fundis to full fixed-price builds across Kenya.
           </p>
         </motion.div>
 
@@ -180,7 +180,7 @@ const SelectedResidences = () => {
                   href="/contact"
                   className="inline-flex items-center gap-2 rounded-lg border border-[#E2E5E2] bg-white hover:border-[#121413] text-[#121413] px-5 py-3.5 text-sm font-medium transition-colors"
                 >
-                  <span>Book Supervision</span>
+                  <span>Book a Free Project Review</span>
                 </Link>
               </div>
             </div>

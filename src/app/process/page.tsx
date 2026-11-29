@@ -13,16 +13,16 @@ import {
 } from "@/components/ui/accordion";
 
 export const metadata: Metadata = {
-  title: "Engineering Approach & Delivery Process",
+  title: "How It Works — 3 Ways to Build & 5-Stage Milestones",
   description:
-    "Five disciplined stages from geotechnical investigation and fixed-sum BOQ through milestone-gated construction and formal commissioning across Kenya.",
+    "Build in Kenya with clear upfront costs and weekly site videos. Choose Plans & BOQ, Independent Site Supervision (5%), or a Full Fixed-Price Build.",
   alternates: {
     canonical: "/process/",
   },
   openGraph: {
-    title: "Engineering Approach & Delivery Process | Eris Engineering",
+    title: "How It Works | Eris Engineering",
     description:
-      "Five disciplined stages from initial geotechnical investigation through formal commissioning for remote certainty.",
+      "Choose Plans & BOQ, Independent Site Supervision, or Full Fixed-Price Construction across 5 verified milestones.",
     url: "/process/",
     type: "website",
     images: [
@@ -36,71 +36,104 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Engineering Approach & Delivery Process | Eris Engineering",
+    title: "How It Works | Eris Engineering",
     description:
-      "Five disciplined stages from geotechnical investigation through formal commissioning.",
+      "Clear upfront costs, milestone payments, and weekly site videos for building in Kenya.",
     images: ["/teak-courtyard.jpg"],
   },
 };
 
+const ENGAGEMENT_PATHS = [
+  {
+    code: "Path 01",
+    title: "Plans & Real Cost Breakdown (BOQ)",
+    bestFor: "Best if you are starting from bare land or planning your budget",
+    summary:
+      "We visit your plot, test the soil, design your house, prepare stamped structural drawings for county approval, and give you an exact item-by-item cost sheet (BOQ) before you dig.",
+    cta: "Book a Free Review for Drawings & BOQ",
+  },
+  {
+    code: "Path 02",
+    title: "Independent Site Supervision (5% of Net Build)",
+    bestFor: "Best if you already have a trusted local fundi or contractor",
+    summary:
+      "You hire your own crew and buy your own hardware directly. Our engineers step onto site at the 5 structural hold points, check steel and concrete against drawings, and send photo PASS/HOLD reports before you pay labor.",
+    cta: "See How This Worked in Vihiga",
+    href: "/projects/vihiga-residence/",
+  },
+  {
+    code: "Path 03",
+    title: "Full Fixed-Price Build",
+    bestFor: "Best if you want one accountable team from start to keys",
+    summary:
+      "We handle everything—soil study, drawings, materials, labour, and weekly Friday site videos—under one locked total contract price split across 5 verified milestones.",
+    cta: "Book a Free Review for Full Build",
+  },
+];
+
 const STAGES = [
   {
     number: "01",
-    title: "Geotechnical and Site Study",
+    title: "Site Visit & Soil Check",
     description:
-      "Every commission begins on site with topographic survey verification, soil bearing capacity testing, drainage mapping, and local authority compliance review before a foundation line is drawn.",
-    deliverable: "Site Feasibility and Soil Bearing Report",
+      "Before drawing a single foundation line, we inspect your plot boundaries, slope, drainage, and dig trial pits to verify the ground strength—so you never overpay for oversized foundations or suffer cracks later.",
+    deliverable: "Site Feasibility & Soil Report",
   },
   {
     number: "02",
-    title: "Fixed-Sum Bill of Quantities",
+    title: "House Design & Exact Cost Sheet (BOQ)",
     description:
-      "Our quantity surveyors and engineers quantify every reinforcement bar, cement grade, aggregate volume, and mechanical allowance into a binding fixed-sum contract schedule.",
-    deliverable: "Signed Fixed-Sum BOQ and Master Schedule",
+      "We design your layout around your family's needs and produce stamped structural drawings plus an itemized Bill of Quantities listing every bag of cement, steel bar, and finish cost upfront.",
+    deliverable: "Stamped Drawings & Itemized BOQ",
   },
   {
     number: "03",
-    title: "Structural and Architectural Detailing",
+    title: "County Approvals & Locked Build Schedule",
     description:
-      "Complete structural reinforcement drawings, MEP coordination, waterproofing details, and finish schedules are finalized so site execution proceeds without guesswork.",
-    deliverable: "Stamped Structural and Construction Drawings",
+      "We support county plan approvals and lock your construction schedule into 5 clear payment milestones—so you know exact costs and timelines before a shovel touches the soil.",
+    deliverable: "Approved Plans & 5-Milestone Schedule",
   },
   {
     number: "04",
-    title: "Milestone-Gated Construction",
+    title: "Milestone Inspections & Friday Site Videos",
     description:
-      "Construction advances through five discrete engineering stages. Each milestone is inspected, recorded on high-definition video every Friday, and verified prior to releasing the subsequent stage.",
-    deliverable: "Weekly Video Logs and Stage Sign-Off Certificates",
+      "Construction moves through 5 structural checkpoints (Setting-Out, Slab, Walls & Ring Beam, Roof, and Plumbing/Handover). Every Friday you receive filmed walkthroughs, and you only pay for the next stage after our engineer signs off.",
+    deliverable: "Weekly Videos & Written PASS/HOLD Reports",
   },
   {
     number: "05",
-    title: "Commissioning and Handover",
+    title: "Testing, Snag List & Handover",
     description:
-      "Pressure testing of plumbing, solar and electrical load verification, snag-list clearance, and formal delivery of as-built drawings and structural warranties.",
-    deliverable: "Keys, As-Built Dossier, and Structural Warranty",
+      "We pressure-test plumbing, verify solar and electrical loads, fix every finishing snag, and hand over your keys along with as-built drawings and structural warranty.",
+    deliverable: "Keys, As-Built Drawings & Warranty",
   },
 ];
 
 const FAQS = [
   {
-    question: "How are material price fluctuations handled during the build?",
+    question: "How do you protect me if cement or steel prices jump mid-build?",
     answer:
-      "Once the fixed-sum Bill of Quantities and construction contract are executed, structural material quantities and supplier allocations are locked at signing so mid-build price volatility is not passed unexpectedly onto the client.",
+      "For Full Fixed-Price Builds, once we sign the itemized Bill of Quantities and contract, structural material quantities and supplier prices are locked—so normal market fluctuations are not passed onto you as surprise top-up calls.",
   },
   {
-    question: "How are payments structured for clients living abroad?",
+    question: "How do payments work if I live abroad?",
     answer:
-      "Payments follow five verified engineering milestones: Substructure, Ground Slab, Superstructure, Roofing and Services, and Final Finishes. Funds for each stage are released only after recorded visual inspection.",
+      "You never send a big lump sum upfront. Payments are split into 5 verified construction stages: Substructure, Ground Slab, Walls & Ring Beam, Roof & Services, and Final Finishes. You only release stage funds after receiving filmed proof and our engineer's sign-off.",
   },
   {
-    question: "Can Eris Engineering build from existing architectural drawings?",
+    question: "What if I already have my own fundi or contractor?",
     answer:
-      "Yes. If you already hold architectural plans, our structural engineers review constructability, perform soil-specific structural detailing, and prepare an itemized Bill of Quantities before mobilization.",
+      "You can hire Eris strictly as your Independent Engineer of Record (5% of net main building works). You keep full control over buying hardware and paying your crew, while we audit all 5 critical stages before concrete or roofing hides mistakes.",
+  },
+  {
+    question: "Can you review house plans or a contractor's BOQ I already have?",
+    answer:
+      "Yes. Bring your existing drawings or BOQ to a free 20-minute project review, or order a full written Engineering & BOQ Audit to catch inflated quantities, missing items, or unsafe rebar sizing before you start.",
   },
   {
     question: "Do you work outside Nairobi?",
     answer:
-      "Yes. Our engineering teams actively execute residential and commercial commissions across Kiambu, Nairobi, Nakuru, Vihiga, and wider Western and Central Kenya.",
+      "Yes. Our engineers actively design, supervise, and build across Nairobi, Kiambu, Nakuru, Vihiga, Kisumu, and wider Central and Western Kenya.",
   },
 ];
 
@@ -150,13 +183,61 @@ export default function ProcessPage() {
           <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
             <div className="max-w-3xl">
               <h1 className="text-4xl sm:text-5xl md:text-6xl font-normal tracking-[-0.03em] leading-[1.06] text-[#121413]">
-                An engineering approach built for remote certainty.
+                A clear, honest way to build from anywhere.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-[#525855] font-light leading-relaxed max-w-2xl">
-                Five disciplined stages from initial geotechnical investigation
-                through formal commissioning, ensuring every structural detail
-                is verified before capital moves.
+                Whether you are starting from bare land, holding existing
+                drawings, or already have a trusted local fundi—pick the level
+                of engineering protection your build needs.
               </p>
+              <div className="mt-7">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 rounded-lg bg-[#1B3B2B] text-[#FAFAFA] hover:bg-[#142C20] px-6 py-3.5 text-sm font-medium transition-colors"
+                >
+                  <span>Book a Free 20-Min Project Review</span>
+                  <ArrowUpRight size={15} weight="regular" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* 3 Ways to Work With Eris */}
+        <section className="pb-20 bg-[#FAFAFA]">
+          <div className="max-w-[1400px] mx-auto px-6 lg:px-10">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+              {ENGAGEMENT_PATHS.map((path) => (
+                <div
+                  key={path.code}
+                  className="bg-white border border-[#E2E5E2] rounded-xl p-7 sm:p-8 flex flex-col justify-between space-y-6"
+                >
+                  <div className="space-y-3">
+                    <div className="font-mono text-xs uppercase tracking-wider text-[#1B3B2B]">
+                      {path.code}
+                    </div>
+                    <h2 className="text-xl sm:text-2xl font-normal tracking-tight text-[#121413]">
+                      {path.title}
+                    </h2>
+                    <p className="text-xs font-medium text-[#1B3B2B]">
+                      {path.bestFor}
+                    </p>
+                    <p className="text-sm text-[#525855] font-light leading-relaxed">
+                      {path.summary}
+                    </p>
+                  </div>
+
+                  <div className="pt-4 border-t border-[#E2E5E2]">
+                    <Link
+                      href={path.href ?? "/contact"}
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1B3B2B] hover:text-[#142C20] transition-colors"
+                    >
+                      <span>{path.cta}</span>
+                      <ArrowUpRight size={15} weight="regular" />
+                    </Link>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>

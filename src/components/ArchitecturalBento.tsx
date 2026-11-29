@@ -22,11 +22,11 @@ const ArchitecturalBento = () => {
         {/* Stacked Architectural Heading */}
         <motion.div {...reveal} className="max-w-2xl mb-14 md:mb-16">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-normal tracking-[-0.025em] leading-[1.1] text-[#121413]">
-            Built on structural discipline.
+            Know what your house will cost—and know every stage is built right.
           </h2>
           <p className="mt-4 text-base md:text-lg text-[#525855] font-light leading-relaxed">
-            Every residence is governed by civil engineering calculations,
-            verified material procurement, and scheduled weekly site records.
+            Whether you live abroad or work full time in Nairobi, you should
+            never send money blindly or wonder what a fundi is doing on site.
           </p>
         </motion.div>
 
@@ -50,11 +50,12 @@ const ArchitecturalBento = () => {
             />
             <div className="absolute bottom-0 left-0 right-0 p-7 md:p-9 text-[#FAFAFA]">
               <h3 className="text-xl md:text-2xl font-normal tracking-tight">
-                Material Permanence
+                Engineered for Your Exact Soil
               </h3>
               <p className="mt-2 text-sm md:text-base text-[#FAFAFA]/80 font-light max-w-md leading-relaxed">
-                Reinforced concrete cantilevers, ventilated timber rainscreens,
-                and hand-dressed stone masonry detailed for decades.
+                Licensed structural engineers test your ground and size every
+                foundation, column, and roof beam so you avoid cracks, leaks,
+                and wasted concrete.
               </p>
             </div>
           </motion.div>
@@ -70,12 +71,12 @@ const ArchitecturalBento = () => {
 
             <div className="mt-12">
               <h3 className="text-xl md:text-2xl font-normal tracking-tight">
-                Milestone-Gated Execution
+                Pay Only After Proof
               </h3>
               <p className="mt-3 text-sm md:text-base text-[#FAFAFA]/80 font-light leading-relaxed">
-                Capital releases strictly against engineer-certified structural
-                completions across five defined stages, governed by a fixed-sum
-                Bill of Quantities.
+                Your build is split into 5 clear structural milestones. You
+                never release the next payment until our engineer inspects the
+                steel and concrete and signs off.
               </p>
             </div>
           </motion.div>
@@ -91,11 +92,12 @@ const ArchitecturalBento = () => {
 
             <div className="mt-10">
               <h3 className="text-xl font-normal tracking-tight">
-                Recorded Site Inspections
+                Weekly Site Videos &amp; Receipts
               </h3>
               <p className="mt-2.5 text-sm text-[#525855] font-light leading-relaxed">
-                High-definition site walkthroughs filmed every week by the
-                supervising engineer alongside verified material delivery logs.
+                Every week you get a filmed walkthrough from our supervising
+                engineer plus verified material receipts—so you see real
+                progress from anywhere.
               </p>
             </div>
           </motion.div>
@@ -118,10 +120,11 @@ const ArchitecturalBento = () => {
             />
             <div className="absolute bottom-0 left-0 right-0 p-7 text-[#FAFAFA]">
               <h3 className="text-xl font-normal tracking-tight">
-                Threshold Precision
+                Every Shilling Itemized Upfront
               </h3>
               <p className="mt-1.5 text-sm text-[#FAFAFA]/80 font-light leading-relaxed">
-                Flush slot-drained glazing tracks and concealed steel lintels.
+                A clear Bill of Quantities tells you exact cement, steel, and
+                finish costs before you dig—no padded hardware bills.
               </p>
             </div>
           </motion.div>
@@ -133,20 +136,21 @@ const ArchitecturalBento = () => {
           >
             <div>
               <h3 className="text-xl font-normal tracking-tight">
-                Principal-Led Practice
+                3 Clear Ways to Work With Us
               </h3>
               <p className="mt-3 text-sm text-[#525855] font-light leading-relaxed">
-                Direct oversight by founding civil and structural engineers from
-                geotechnical soil investigation through final commissioning.
+                Start with Custom Plans &amp; a Real BOQ, hire us to supervise
+                your own local fundi (5% of net build cost), or choose a Full
+                Fixed-Price Build.
               </p>
             </div>
 
             <div className="pt-8">
               <Link
-                href="/about"
+                href="/process"
                 className="inline-flex items-center gap-2 text-sm font-medium text-[#1B3B2B] hover:text-[#142C20] transition-colors"
               >
-                <span>Practice Overview</span>
+                <span>Compare Our 3 Build Paths</span>
                 <ArrowUpRight size={15} weight="regular" />
               </Link>
             </div>

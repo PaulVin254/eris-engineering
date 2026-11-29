@@ -3,16 +3,16 @@ import Header from "@/components/Header";
 import { CalculatorClient } from "@/components/CalculatorClient";
 
 export const metadata: Metadata = {
-  title: "Fundi Construction Cost Calculator",
+  title: "Instant Build Cost Estimator (Kenya)",
   description:
-    "Real-time AI-powered construction cost breakdown for residential building projects in Kenya, covering materials, labor, and stage estimates.",
+    "Get an instant ballpark cost breakdown for building your home in Kenya—covering substructure, superstructure, roofing, finishes, and labor.",
   alternates: {
     canonical: "/calculator/",
   },
   openGraph: {
-    title: "Fundi Construction Cost Calculator | Eris Engineering",
+    title: "Instant Build Cost Estimator | Eris Engineering",
     description:
-      "Real-time AI-powered construction cost breakdown for residential building projects in Kenya.",
+      "Instant cost breakdown for residential building projects in Kenya, covering materials, labor, and construction stages.",
     url: "/calculator/",
     type: "website",
     images: [
@@ -26,16 +26,16 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fundi Construction Cost Calculator | Eris Engineering",
+    title: "Instant Build Cost Estimator | Eris Engineering",
     description:
-      "Real-time AI-powered construction cost breakdown for residential building projects in Kenya.",
+      "Instant ballpark cost breakdown for residential building projects in Kenya.",
     images: ["/cedar-hero.jpg"],
   },
 };
 
 export default function CalculatorPage() {
   return (
-    <div className="min-h-screen bg-slate-50 font-sans flex flex-col">
+    <div className="min-h-screen bg-[#FAFAFA] text-[#121413] selection:bg-[#1B3B2B] selection:text-[#FAFAFA] flex flex-col">
       <Header />
       <CalculatorClient />
     </div>

@@ -66,7 +66,7 @@ const ResidenceMonographLayout = ({
                   href="/contact"
                   className="inline-flex items-center gap-2 rounded-lg bg-[#FAFAFA] text-[#121413] hover:bg-[#F1F2F0] px-6 py-3.5 text-sm font-medium transition-colors"
                 >
-                  <span>Private Inquiry</span>
+                  <span>Book Free Review for This Design</span>
                   <ArrowUpRight size={15} weight="regular" />
                 </Link>
                 <Link
@@ -74,7 +74,7 @@ const ResidenceMonographLayout = ({
                   className="inline-flex items-center gap-2 rounded-lg border border-[#FAFAFA]/35 bg-[#121413]/30 backdrop-blur-sm text-[#FAFAFA] hover:bg-[#FAFAFA]/15 px-5 py-3.5 text-sm font-medium transition-colors"
                 >
                   <ArrowLeft size={15} weight="regular" />
-                  <span>All Series</span>
+                  <span>All House Designs</span>
                 </Link>
               </div>
             </div>
@@ -87,7 +87,7 @@ const ResidenceMonographLayout = ({
             <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-[#E2E5E2]">
               <div className="py-7 pr-6">
                 <div className="text-xs text-[#525855] uppercase tracking-wider">
-                  Gross Floor Area
+                  Floor Area
                 </div>
                 <div className="mt-1.5 font-mono text-lg text-[#121413]">
                   {residence.areaSqm}
@@ -95,7 +95,7 @@ const ResidenceMonographLayout = ({
               </div>
               <div className="py-7 lg:px-8">
                 <div className="text-xs text-[#525855] uppercase tracking-wider">
-                  Accommodation
+                  Bedrooms
                 </div>
                 <div className="mt-1.5 font-mono text-lg text-[#121413]">
                   {residence.bedrooms} Bedrooms
@@ -103,7 +103,7 @@ const ResidenceMonographLayout = ({
               </div>
               <div className="py-7 pr-6 lg:px-8">
                 <div className="text-xs text-[#525855] uppercase tracking-wider">
-                  Roof Assembly
+                  Roof Type
                 </div>
                 <div className="mt-1.5 text-base font-medium text-[#121413]">
                   {residence.roofSystem}
@@ -111,7 +111,7 @@ const ResidenceMonographLayout = ({
               </div>
               <div className="py-7 lg:pl-8">
                 <div className="text-xs text-[#525855] uppercase tracking-wider">
-                  Indicative Build Budget
+                  Estimated Build Cost
                 </div>
                 <div className="mt-1.5 font-mono text-lg text-[#1B3B2B]">
                   {residence.estimateRange}

@@ -8,10 +8,10 @@ import { List, X, ArrowUpRight } from "@phosphor-icons/react";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
-  { label: "Residences", to: "/projects" },
-  { label: "Signature Series", to: "/concepts" },
-  { label: "Approach", to: "/process" },
-  { label: "Practice", to: "/about" },
+  { label: "Projects", to: "/projects" },
+  { label: "House Designs", to: "/concepts" },
+  { label: "How It Works", to: "/process" },
+  { label: "Our Engineers", to: "/about" },
 ];
 
 const DARK_HERO_ROUTES = [
@@ -103,7 +103,7 @@ const Header = () => {
                   : "bg-[#1B3B2B] text-[#FAFAFA] hover:bg-[#142C20]"
               )}
             >
-              <span>Private Inquiry</span>
+              <span>Book Free Review</span>
               <ArrowUpRight size={15} weight="regular" />
             </Link>
 
@@ -154,14 +154,15 @@ const Header = () => {
 
             <div className="pt-8 space-y-4">
               <p className="text-sm text-[#525855]">
-                Nairobi and Western Kenya. Direct principal engineering oversight.
+                Building in Nairobi, Central, or Western Kenya? Talk directly
+                with a licensed engineer.
               </p>
               <Link
                 href="/contact"
                 onClick={() => setMenuOpen(false)}
                 className="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-[#1B3B2B] text-[#FAFAFA] hover:bg-[#142C20] px-6 py-3.5 text-sm font-medium"
               >
-                <span>Private Inquiry</span>
+                <span>Book Free Review</span>
                 <ArrowUpRight size={16} weight="regular" />
               </Link>
             </div>

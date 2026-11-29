@@ -40,30 +40,35 @@ const HeroMonograph = () => {
           className="max-w-3xl"
         >
           <h1 className="text-[2.125rem] sm:text-5xl md:text-6xl lg:text-[4.25rem] font-normal tracking-[-0.03em] leading-[1.08] text-[#FAFAFA]">
-            Architecture engineered with quiet precision.
+            Build your home in Kenya without guesswork or surprise costs.
           </h1>
 
-          <p className="mt-5 text-base sm:text-lg text-[#FAFAFA]/80 font-light leading-relaxed max-w-xl">
-            Private residences across Kenya, executed by structural engineers
-            under fixed-sum contracts and documented weekly.
+          <p className="mt-5 text-base sm:text-lg text-[#FAFAFA]/85 font-light leading-relaxed max-w-xl">
+            Start with custom house plans, structural drawings, and a real
+            item-by-item cost breakdown (BOQ) upfront—then hire us to build at
+            one locked price or supervise your own fundi with weekly filmed proof.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <Link
-              href="/projects"
+              href="/contact"
               className="inline-flex items-center gap-2 rounded-lg bg-[#FAFAFA] text-[#121413] hover:bg-[#F1F2F0] px-6 py-3.5 text-sm font-medium transition-colors active:scale-[0.98]"
             >
-              <span>Selected Work</span>
+              <span>Book a Free Project Review</span>
               <ArrowUpRight size={16} weight="regular" />
             </Link>
 
             <Link
-              href="/contact"
+              href="/projects/vihiga-residence/"
               className="inline-flex items-center gap-2 rounded-lg border border-[#FAFAFA]/35 bg-[#121413]/30 backdrop-blur-sm text-[#FAFAFA] hover:bg-[#FAFAFA]/15 px-6 py-3.5 text-sm font-medium transition-colors active:scale-[0.98]"
             >
-              <span>Private Inquiry</span>
+              <span>See Real Case Studies &amp; Costs</span>
             </Link>
           </div>
+
+          <p className="mt-4 text-xs text-[#FAFAFA]/70 font-light tracking-wide">
+            20-minute call with a licensed engineer · Built for diaspora &amp; local homeowners
+          </p>
         </motion.div>
       </div>
     </section>

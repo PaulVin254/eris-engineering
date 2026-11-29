@@ -3,7 +3,7 @@ import { ArrowUpRight, MapPin, Phone, EnvelopeSimple } from "@phosphor-icons/rea
 import { SIGNATURE_RESIDENCES } from "@/data/signatureResidences";
 
 const WHATSAPP_URL =
-  "https://wa.me/254717297022?text=Hello%20Eris%20Engineering%2C%20I%20would%20like%20to%20discuss%20a%20private%20residential%20commission%20in%20Kenya.";
+  "https://wa.me/254717297022?text=Hello%20Eris%20Engineering%2C%20I%20would%20like%20to%20book%20a%20free%2020-minute%20project%20review%20for%20my%20build%20in%20Kenya.";
 
 const Footer = () => {
   return (
@@ -20,40 +20,41 @@ const Footer = () => {
               />
             </Link>
             <p className="text-sm text-white/70 font-light leading-relaxed max-w-sm">
-              Structural engineering and custom residential construction across
-              Kenya, governed by fixed-sum contracts and principal oversight.
+              Licensed structural engineers helping local and diaspora families
+              design, budget, supervise, and build homes across Kenya without
+              cost surprises.
             </p>
           </div>
 
           {/* Studio Links */}
           <div className="md:col-span-2 space-y-4">
             <h3 className="text-xs font-medium uppercase tracking-widest text-white/50">
-              Practice
+              Explore
             </h3>
             <ul className="space-y-3 text-sm text-white/80">
               <li>
                 <Link href="/projects" className="hover:text-white transition-colors">
-                  Residences
+                  Projects
                 </Link>
               </li>
               <li>
                 <Link href="/concepts" className="hover:text-white transition-colors">
-                  Signature Series
+                  House Designs
                 </Link>
               </li>
               <li>
                 <Link href="/process" className="hover:text-white transition-colors">
-                  Approach
+                  How It Works
                 </Link>
               </li>
               <li>
                 <Link href="/about" className="hover:text-white transition-colors">
-                  The Practice
+                  Our Engineers
                 </Link>
               </li>
               <li>
                 <Link href="/contact" className="hover:text-white transition-colors">
-                  Private Inquiry
+                  Book Free Review
                 </Link>
               </li>
             </ul>
@@ -135,7 +136,7 @@ const Footer = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-white/25 hover:border-white/60 px-4 py-2.5 text-sm font-medium text-[#FAFAFA] transition-colors"
             >
-              <span>Direct WhatsApp</span>
+              <span>Chat on WhatsApp</span>
               <ArrowUpRight size={15} weight="light" />
             </a>
           </div>

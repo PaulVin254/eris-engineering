@@ -94,7 +94,7 @@ const organizationSchema = {
         "Custom home design, structural drawings, and fixed-price residential construction in Kenya for diaspora and local homeowners—backed by an upfront BOQ, milestone payments, and weekly filmed site updates.",
       telephone: "+254717297022",
       email: "paul@eris.co.ke",
-      priceRange: "KES 17M - 35M+",
+      priceRange: "KES 2.5M - 35M+",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Westlands, Nairobi",
