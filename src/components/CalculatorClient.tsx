@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { supabase } from "@/integrations/supabase/client";
 import {
   Copy,
   Check,
@@ -412,6 +413,26 @@ export function CalculatorClient() {
                       {msg.requestLeadInfo && idx === messages.length - 1 && (
                         <LeadCaptureForm
                           onSubmit={(name, email) => {
+                            void supabase
+                              .from("contact_leads")
+                              .insert({
+                                name: name.trim(),
+                                email: email.trim(),
+                                phone: "Not provided (Calculator)",
+                                project_type: "cost_calculator_pdf",
+                                budget_range: "calculator_estimate",
+                                message:
+                                  "Requested PDF cost breakdown from /calculator",
+                                source_page: "/calculator",
+                              })
+                              .then(({ error }) => {
+                                if (error) {
+                                  console.error(
+                                    "Calculator lead save error:",
+                                    error
+                                  );
+                                }
+                              });
                             handleSubmit(
                               undefined,
                               `My name is ${name} and my email is ${email}. Please send the PDF.`

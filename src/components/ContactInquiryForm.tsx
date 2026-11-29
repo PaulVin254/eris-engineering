@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
+import { CheckCircle2 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -37,6 +38,7 @@ const formSchema = z.object({
 export function ContactInquiryForm() {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitted, setSubmitted] = useState(false);
 
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
@@ -52,36 +54,18 @@ export function ContactInquiryForm() {
     setIsSubmitting(true);
 
     try {
-      const leadClient = supabase as unknown as {
-        from: (table: "contact_leads") => {
-          insert: (rows: Array<{
-            name: string;
-            email: string;
-            phone: string;
-            project_type: string;
-            budget_range: string;
-            message: string | null;
-            created_at: string;
-          }>) => {
-            select: () => Promise<{ error: { message: string } | null }>;
-          };
-        };
-      };
+      const sourcePage =
+        typeof window !== "undefined" ? window.location.pathname : "/contact";
 
-      const { error } = await leadClient
-        .from("contact_leads")
-        .insert([
-          {
-            name: values.name,
-            email: values.email,
-            phone: values.phone,
-            project_type: values.projectType,
-            budget_range: values.budgetRange,
-            message: values.message || null,
-            created_at: new Date().toISOString(),
-          },
-        ])
-        .select();
+      const { error } = await supabase.from("contact_leads").insert({
+        name: values.name.trim(),
+        email: values.email.trim(),
+        phone: values.phone.trim(),
+        project_type: values.projectType,
+        budget_range: values.budgetRange,
+        message: values.message?.trim() || null,
+        source_page: sourcePage,
+      });
 
       if (error) {
         console.error("Supabase error:", error);
@@ -95,10 +79,11 @@ export function ContactInquiryForm() {
       }
 
       toast({
-        title: "Inquiry Received",
+        title: "Review Request Received",
         description:
-          "A founding engineer will respond within one business day to arrange your consultation.",
+          "Eng. Paul Wakoli's team will respond within one business day to confirm your 20-minute review.",
       });
+      setSubmitted(true);
       form.reset();
     } catch (error) {
       console.error("Submission error:", error);
@@ -111,6 +96,44 @@ export function ContactInquiryForm() {
     } finally {
       setIsSubmitting(false);
     }
+  }
+
+  if (submitted) {
+    return (
+      <div className="rounded-xl border border-[#1B3B2B]/25 bg-[#F1F2F0] p-6 sm:p-8 space-y-5">
+        <div className="flex items-start gap-3">
+          <CheckCircle2 className="w-6 h-6 text-[#1B3B2B] shrink-0 mt-0.5" />
+          <div>
+            <h3 className="text-xl font-medium text-[#121413]">
+              Your 20-minute project review request is in.
+            </h3>
+            <p className="mt-2 text-sm text-[#525855] leading-relaxed">
+              Eng. Paul Wakoli&apos;s team will reply within one business day to
+              confirm your call time. Need an immediate answer? Message us
+              directly on WhatsApp.
+            </p>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-3 pt-1">
+          <a
+            href="https://wa.me/254717297022?text=Hello%20Eris%20Engineering%2C%20I%20just%20submitted%20my%20project%20review%20request%20on%20the%20website."
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center rounded-lg bg-[#1B3B2B] hover:bg-[#142C20] text-[#FAFAFA] px-5 py-2.5 text-sm font-medium transition-colors"
+          >
+            Chat on WhatsApp Now
+          </a>
+          <Button
+            type="button"
+            variant="outline"
+            onClick={() => setSubmitted(false)}
+            className="rounded-lg border-[#E2E5E2] bg-white hover:border-[#121413] text-[#121413] text-sm"
+          >
+            Submit Another Inquiry
+          </Button>
+        </div>
+      </div>
+    );
   }
 
   return (
