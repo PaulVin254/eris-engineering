@@ -101,6 +101,28 @@ const organizationSchema = {
         addressRegion: "Nairobi",
         addressCountry: "KE",
       },
+      hasMap: "https://share.google/zH4UmEePTnZuiVOP2",
+      openingHoursSpecification: [
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          opens: "08:00",
+          closes: "17:00",
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: "Saturday",
+          opens: "09:00",
+          closes: "13:00",
+        },
+      ],
+      contactPoint: {
+        "@type": "ContactPoint",
+        telephone: "+254717297022",
+        contactType: "customer service",
+        email: "paul@eris.co.ke",
+        availableLanguage: ["English", "Swahili"],
+      },
       areaServed: [
         { "@type": "Country", name: "Kenya" },
         { "@type": "City", name: "Nairobi" },
@@ -112,6 +134,14 @@ const organizationSchema = {
         "@type": "Person",
         name: "Eng. Paul Wakoli",
       },
+      knowsAbout: [
+        "Custom Residential Architecture in Kenya",
+        "Structural Engineering Kenya",
+        "Diaspora Home Construction in Kenya",
+        "Bill of Quantities (BOQ) Auditing",
+        "Fixed-Price Residential Building",
+        "Design and Build Services Kenya",
+      ],
       sameAs: [
         "https://erisengineering.co.ke",
         "https://www.instagram.com/erisbuilders/",
