@@ -24,6 +24,7 @@ import {
   CardDescription,
 } from "@/components/ui/card";
 import { useToast } from "@/hooks/use-toast";
+import { trackEvent } from "@/lib/analytics";
 import { ChatMessageList } from "@/components/ui/chat-message-list";
 import {
   ChatBubble,
@@ -431,6 +432,12 @@ export function CalculatorClient() {
                                     "Calculator lead save error:",
                                     error
                                   );
+                                } else {
+                                  trackEvent("generate_lead", {
+                                    method: "calculator_pdf",
+                                    service_interest: "cost_calculator_pdf",
+                                    budget_range: "calculator_estimate",
+                                  });
                                 }
                               });
                             handleSubmit(

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "@phosphor-icons/react/dist/ssr";
+import { TrackedLink } from "@/components/TrackedLink";
 
 const WHATSAPP_URL =
   "https://wa.me/254717297022?text=Hello%20Eris%20Engineering%2C%20I%20would%20like%20to%20book%20a%20free%2020-minute%20project%20review%20for%20my%20build%20in%20Kenya.";
@@ -29,15 +30,17 @@ const PrivateInquirySection = () => {
               <ArrowUpRight size={15} weight="regular" />
             </Link>
 
-            <a
+            <TrackedLink
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
+              eventName="whatsapp_click"
+              eventParams={{ link_location: "private_inquiry_cta" }}
               className="inline-flex items-center gap-2 rounded-lg border border-[#E2E5E2] bg-white hover:border-[#121413] text-[#121413] px-6 py-3.5 text-sm font-medium transition-colors"
             >
               <span>Chat on WhatsApp</span>
               <ArrowUpRight size={15} weight="light" />
-            </a>
+            </TrackedLink>
           </div>
         </div>
       </div>

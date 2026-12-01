@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowUpRight, MapPin, Phone, EnvelopeSimple } from "@phosphor-icons/react/dist/ssr";
 import { SIGNATURE_RESIDENCES } from "@/data/signatureResidences";
+import { TrackedLink } from "@/components/TrackedLink";
 
 const WHATSAPP_URL =
   "https://wa.me/254717297022?text=Hello%20Eris%20Engineering%2C%20I%20would%20like%20to%20book%20a%20free%2020-minute%20project%20review%20for%20my%20build%20in%20Kenya.";
@@ -114,13 +115,15 @@ const Footer = () => {
                 <MapPin size={16} weight="light" className="mt-0.5 text-white/60 shrink-0" />
                 <span>Westlands, Nairobi and Western Kenya</span>
               </div>
-              <a
+              <TrackedLink
                 href="tel:+254717297022"
+                eventName="phone_click"
+                eventParams={{ link_location: "footer" }}
                 className="flex items-center gap-3 hover:text-white transition-colors"
               >
                 <Phone size={16} weight="light" className="text-white/60 shrink-0" />
                 <span>+254 717 297 022</span>
-              </a>
+              </TrackedLink>
               <a
                 href="mailto:paul@eris.co.ke"
                 className="flex items-center gap-3 hover:text-white transition-colors"
@@ -130,15 +133,17 @@ const Footer = () => {
               </a>
             </div>
 
-            <a
+            <TrackedLink
               href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
+              eventName="whatsapp_click"
+              eventParams={{ link_location: "footer" }}
               className="inline-flex items-center gap-2 rounded-lg border border-white/25 hover:border-white/60 px-4 py-2.5 text-sm font-medium text-[#FAFAFA] transition-colors"
             >
               <span>Chat on WhatsApp</span>
               <ArrowUpRight size={15} weight="light" />
-            </a>
+            </TrackedLink>
           </div>
         </div>
 

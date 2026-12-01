@@ -25,6 +25,7 @@ import {
   FormMessage,
 } from "@/components/ui/form";
 import { useToast } from "@/hooks/use-toast";
+import { trackEvent } from "@/lib/analytics";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -78,6 +79,12 @@ export function ContactInquiryForm() {
         return;
       }
 
+      trackEvent("generate_lead", {
+        method: "contact_form",
+        service_interest: values.projectType,
+        budget_range: values.budgetRange,
+      });
+
       toast({
         title: "Review Request Received",
         description:
@@ -119,6 +126,11 @@ export function ContactInquiryForm() {
             href="https://wa.me/254717297022?text=Hello%20Eris%20Engineering%2C%20I%20just%20submitted%20my%20project%20review%20request%20on%20the%20website."
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() =>
+              trackEvent("whatsapp_click", {
+                link_location: "post_submit_confirmation",
+              })
+            }
             className="inline-flex items-center justify-center rounded-lg bg-[#1B3B2B] hover:bg-[#142C20] text-[#FAFAFA] px-5 py-2.5 text-sm font-medium transition-colors"
           >
             Chat on WhatsApp Now
